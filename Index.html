@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10121b">
+  <title>My Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <div>
+        <h1>My Notes 📝</h1>
+        <p>Your thoughts, all in one place.</p>
+      </div>
+    </header>
+
+    <input
+      type="search"
+      id="search"
+      placeholder="🔍 Search your notes..."
+    >
+
+    <section class="editor">
+      <h2 id="editor-heading">Create a note</h2>
+
+      <input
+        type="text"
+        id="note-title"
+        placeholder="Note title"
+        maxlength="100"
+      >
+
+      <textarea
+        id="note-content"
+        placeholder="Write something..."
+        rows="5"
+        maxlength="10000"
+      ></textarea>
+
+      <div class="editor-buttons">
+        <button id="save-btn">Save Note</button>
+        <button id="cancel-btn" class="secondary" hidden>
+          Cancel
+        </button>
+      </div>
+    </section>
+
+    <section class="notes-section">
+      <h2>My Collection</h2>
+      <div id="notes-list"></div>
+      <p id="empty-message">No notes yet. Create your first note!</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
