@@ -1,0 +1,138 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10121b;
+  color: #ffffff;
+}
+
+.app {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  padding: 22px;
+}
+
+header {
+  padding: 15px 0;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+header p {
+  color: #a6a9b8;
+  margin: 0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 12px;
+  border: 1px solid #343849;
+  border-radius: 12px;
+  background: #1c2030;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #8b7cff;
+}
+
+textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.editor {
+  background: #191d2b;
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 19px;
+}
+
+.editor-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background: #8170ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.secondary {
+  background: #35394a;
+}
+
+.notes-section h2 {
+  margin-bottom: 18px;
+}
+
+.note-card {
+  background: #1c2030;
+  border: 1px solid #303548;
+  border-radius: 15px;
+  padding: 17px;
+  margin-bottom: 13px;
+}
+
+.note-card h3 {
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.note-card p {
+  color: #c0c3d0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.note-date {
+  color: #888da0;
+  font-size: 12px;
+}
+
+.note-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.note-actions button {
+  padding: 9px 13px;
+}
+
+.delete-btn {
+  background: #bd4658;
+}
+
+#empty-message {
+  color: #969bad;
+  text-align: center;
+  padding: 25px 5px;
+}
+
+[hidden] {
+  display: none !important;
+}
