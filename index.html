@@ -4,58 +4,79 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10121b">
-  <title>My Notes</title>
+  <meta name="theme-color" content="#121212">
+  <title>Xolt Notes</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <div class="app">
-    <header>
-      <div>
-        <h1>My Notes 📝</h1>
-        <p>Your thoughts, all in one place.</p>
-      </div>
-    </header>
+  <header>
+    <h1>Xolt Notes 😼😼</h1>
 
+    <div class="menu-container">
+      <button id="menuBtn" aria-label="Open menu">⋮</button>
+
+      <div id="menu" hidden>
+        <button id="aboutBtn">About</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
     <input
-      type="search"
-      id="search"
-      placeholder="🔍 Search your notes..."
+      type="text"
+      id="searchInput"
+      placeholder="Search your notes..."
     >
 
-    <section class="editor">
-      <h2 id="editor-heading">Create a note</h2>
+    <div id="notesContainer"></div>
+  </main>
 
-      <input
-        type="text"
-        id="note-title"
-        placeholder="Note title"
-        maxlength="100"
-      >
+  <section id="aboutSection" hidden>
+    <h2>About Xolt Notes</h2>
 
-      <textarea
-        id="note-content"
-        placeholder="Write something..."
-        rows="5"
-        maxlength="10000"
-      ></textarea>
+    <p>Best video on the internet 🎬</p>
+    <p>Definitely worth watching!</p>
 
-      <div class="editor-buttons">
-        <button id="save-btn">Save Note</button>
-        <button id="cancel-btn" class="secondary" hidden>
-          Cancel
-        </button>
-      </div>
-    </section>
+    <a
+      href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+      target="_blank"
+      rel="noopener noreferrer">
+      ▶ Watch the best video
+    </a>
 
-    <section class="notes-section">
-      <h2>My Collection</h2>
-      <div id="notes-list"></div>
-      <p id="empty-message">No notes yet. Create your first note!</p>
-    </section>
-  </div>
+    <br><br>
+
+    <button id="closeAboutBtn">Close</button>
+  </section>
+
+  <footer>
+    <p>© 2026 Xolt Notes</p>
+  </footer>
 
   <script src="script.js"></script>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const menu = document.getElementById("menu");
+    const aboutBtn = document.getElementById("aboutBtn");
+    const aboutSection = document.getElementById("aboutSection");
+    const closeAboutBtn = document.getElementById("closeAboutBtn");
+
+    menuBtn.addEventListener("click", () => {
+      menu.hidden = !menu.hidden;
+    });
+
+    aboutBtn.addEventListener("click", () => {
+      menu.hidden = true;
+      aboutSection.hidden = false;
+    });
+
+    closeAboutBtn.addEventListener("click", () => {
+      aboutSection.hidden = true;
+    });
+  </script>
+
 </body>
 </html>
